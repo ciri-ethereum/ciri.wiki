@@ -7,21 +7,18 @@ Ciri project aimed to implement a full feature set Ethereum client, so our first
 
 ## Implement the Minimal Ethereum
 
-Currently, we have an almost completed EVM, the next big part is to passes the state tests and chain tests provide by [Ethereum tests project](https://github.com/ethereum/tests)(passes those tests can encourage us Ciri is following the Ethereum specs).
+Currently, we have an almost completed EVM, if we pass the chain tests provide by [Ethereum tests project](https://github.com/ethereum/tests), we can consider our EVM is fit Ethereum specs, and step into P2P networking.
 
 There are other missing components:
 
 ### JornalDB
 A revert-able state database implementation used to handle blockchain reorg(fork).
 
-### Chain struct
-We also already have a minimal implemented Chain, need more works to make it passes the chain tests.
-
-### EVM
-Also, need more works to passes the Ethereum state and chain tests.
+### Chain and EVM
+We need more works to make it passes the chain tests.
 
 ### P2P network
-Ethereum P2P network is complex and confuses, consider to integrate [libp2p](https://github.com/libp2p) as low-level network component.
+Ethereum P2P network is complex and confuses, consider to integrate [libp2p](https://github.com/libp2p) as the low-level network component.
 
 Still need to implement Ethereum protocol upon p2p: light client, full client, sharding...
 
@@ -35,7 +32,7 @@ POS and Sharding are both complexes (I think even more complex than current Ethe
 
 To gain more effective performance, we can run Ciri client upon JRuby and TruffleRuby.
 
-## Attract more contributors
+## Encourage more contributors
 
 This is the really hard part, there are not many developers both familiar Ethereum and Ruby, maybe we can attract more contributors after Ciri lived on main-net.
 
