@@ -48,5 +48,13 @@ To gain more effective performance, we can run Ciri client upon JRuby and Truffl
 
 This is the really hard part, there are not many developers both familiar Ethereum and Ruby, maybe we can attract more contributors after Ciri lived on main-net.
 
-Want to contribute to this project? Talk to me on [Gitter](https://gitter.im/ciri-ethereum/Lobby) I'll help you.
+## How to learn Ethereum and contribute to Ciri?
 
+1. Download Ethereum client(geth or parity) and play
+2. Learn Ethereum basic knowledge by reading articles, [books](https://github.com/ethereumbook/ethereumbook), videos
+3. Read Ethereum Wiki https://github.com/ethereum/wiki/wiki
+4. Learn Ethereum client source code (geth, parity, or py-evm).
+5. Clone Ciri repo and try run tests.
+6. Pick an issue to solve and send Pull Request.
+
+Want to contribute to this project? Talk to me on [Gitter](https://gitter.im/ciri-ethereum/Lobby) I'll help you.
