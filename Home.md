@@ -3,24 +3,36 @@ Welcome to the ciri wiki!
 
 # Roadmap
 
-Ciri project aimed to implement a full feature set Ethereum client, so our first target is to bring it to Ethereum main-net as soon as possible, There are some hard problems need to work out.
+Ciri project aimed to implement a full feature set Ethereum client, so our first target is to bring ciri to Ethereum main-net as soon as possible, There are many hard problems need to work out.
 
-## Implement the Minimal Ethereum
+## Minimal Ethereum
 
-Currently, we have an almost completed EVM, if we pass the chain tests provide by [Ethereum tests project](https://github.com/ethereum/tests), we can consider our EVM is fit Ethereum specs, and step into P2P networking.
+Ethereum is mainly a composite of EVM, Chain and P2P networking.
 
-There are other missing components:
+Currently, we already have EVM and Chain.
+
+There are some tests provide by [Ethereum tests project](https://github.com/ethereum/tests), we can consider our EVM and Chain is fit the Ethereum specs if we pass all the tests, and then we can step into P2P networking part implementation.
+
+See https://github.com/ciri-ethereum/ciri/projects/1 for EVM and Chain progress.
+(Currently, we working on BlockChainTest, other Ethereum tests are already passed)
+
+There are other missing parts:
 
 ### JornalDB
-A revert-able state database implementation used to handle blockchain reorg(fork).
-
-### Chain and EVM
-We need more works to make it passes the chain tests.
+A revert-able state database implementation used to handle blockchain reorg(fork), should be easy to implement.
 
 ### P2P network
-Ethereum P2P network is complex and confuses, consider to integrate [libp2p](https://github.com/libp2p) as the low-level network component.
+Ethereum P2P network is complex and confuses, hard to implementation, consider to integrate already exist [libp2p](https://github.com/libp2p) library as the low-level network component.
 
-Still need to implement Ethereum protocol upon p2p: light client, full client, sharding...
+Still need to implement Ethereum protocols upon p2p layer: light client, full client, sharding...
+
+### KeyStore
+
+Implement key store for the client.
+
+### Ciri CLI or Web UI
+
+We need a UI/CLI tool.
 
 ## Future works
 
