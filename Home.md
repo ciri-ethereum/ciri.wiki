@@ -55,6 +55,6 @@ This is the really hard part, there are not many developers both familiar Ethere
 3. Read Ethereum Wiki https://github.com/ethereum/wiki/wiki
 4. Learn Ethereum client source code (geth, parity, or py-evm).
 5. Clone Ciri repo and try run tests.
-6. Pick an issue to solve and send Pull Request.
+6. [Pick an issue](https://github.com/ciri-ethereum/ciri/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to solve then send Pull Request.
 
 Want to contribute to this project? Talk to me on [Gitter](https://gitter.im/ciri-ethereum/Lobby) I'll help you.
