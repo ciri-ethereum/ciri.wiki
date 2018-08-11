@@ -14,7 +14,7 @@ Currently, we already have EVM and Chain.
 There are some tests provide by [Ethereum tests project](https://github.com/ethereum/tests), we can consider our EVM and Chain is fit the Ethereum specs if we pass all the tests, and then we can step into P2P networking part implementation.
 
 See https://github.com/ciri-ethereum/ciri/projects/1 for EVM and Chain progress.
-(Currently, we working on BlockChainTest, other Ethereum tests are already passed)
+(Currently, we have passed all Ethereum tests)
 
 There are other missing parts:
 
